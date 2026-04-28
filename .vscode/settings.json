@@ -1,0 +1,16 @@
+{
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#D97706",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#B45309",
+    "titleBar.inactiveForeground": "#FFFFFF",
+    "activityBar.background": "#D97706",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.inactiveForeground": "#FDE68A",
+    "statusBar.background": "#B45309",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBar.debuggingBackground": "#92400E",
+    "statusBar.debuggingForeground": "#FFFFFF"
+  },
+  "window.title": "◆ Âmbar — analytics-agent"
+}

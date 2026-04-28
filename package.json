@@ -1,0 +1,16 @@
+{
+  "name": "analytics-agent",
+  "version": "1.0.0",
+  "description": "Analytics specialist. Transforma dados em decisões. GA4, funis, dashboards, alertas.",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.103.2",
+    "dotenv": "^17.4.2"
+  }
+}
